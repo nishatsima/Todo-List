@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FocusPro - To-Do List & Timer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- 🌟 Hero Section -->
+<header class="hero d-flex align-items-center text-white text-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Welcome to FocusPro</h1>
+    <p class="lead">Stay organized. Stay focused. Boost your productivity.</p>
+    <a href="#app" class="btn btn-primary btn-lg mt-3">🚀 Get Started</a>
+  </div>
+</header>
+
+<!-- 🚀 Main App Section -->
+<div class="container my-5" id="app">
+  <div class="row g-4 align-items-start">
+
+    <!-- Timer Section -->
+    <div class="col-md-6">
+      <div class="card shadow p-4 h-100">
+        <h3 class="text-center">🕒 Focus Timer</h3>
+        <h1 id="timeDisplay" class="display-4 text-center my-4">01:00:00</h1>
+
+        <div class="d-flex justify-content-center gap-2 mb-3 flex-wrap">
+          <button class="btn btn-success" id="startBtn">▶️ Start</button>
+          <button class="btn btn-warning" id="pauseBtn">⏸ Pause</button>
+          <button class="btn btn-danger" id="resetBtn">🔄 Reset</button>
+        </div>
+        <p id="statusMsg" class="text-center">Status: Ready to start</p>
+      </div>
+    </div>
+
+    <!-- To-Do List Section -->
+    <div class="col-md-6">
+      <div class="card shadow p-4 h-100">
+        <h3 class="text-center">📝 To-Do List</h3>
+        <div class="input-group mb-3">
+          <input type="text" id="taskInput" class="form-control" placeholder="Enter a task..." />
+          <button class="btn btn-primary" id="addTaskBtn">Add</button>
+        </div>
+        <ul class="list-group" id="taskList"></ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- 🧠 Subject-wise Study Table 
+<div class="container my-5">
+  <div class="card p-4">
+    <h4 class="text-center text-info">📚 Study Tracker</h4>
+    <table class="table table-bordered table-striped text-center">
+      <thead class="table-secondary">
+        <tr>
+          <th>Day</th>
+          <th>Topic</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="studyTableBody">
+        JavaScript will insert rows here 
+      </tbody>
+    </table>
+  </div>
+</div> -->
+
+<!-- 📅 Exam Countdown -->
+<div class="container my-5">
+  <div class="card p-4 bg-light">
+    <h3 class="text-center text-danger">📚 Exam Countdown</h3>
+    <p class="text-center lead">Your exam is on: <strong id="examDateDisplay">11th</strong></p>
+    <h4 class="text-center text-primary" id="countdownTimer">⏳ Calculating...</h4>
+  </div>
+</div>
+
+
+
+
+  <div class="card p-3 mt-4" id="taskSection" style="display:none;">
+    <h5>📝 Tasks for <span id="selectedDate"></span></h5>
+    <input type="text" class="form-control mb-2" id="calendarTaskInput" placeholder="Add a task">
+    <button class="btn btn-success mb-2" id="addCalendarTaskBtn">Add Task</button>
+    <ul class="list-group" id="calendarTaskList"></ul>
+  </div>
+</div>
+
+<!-- Bootstrap JS and Your Script -->
+<script src="script.js"></script>
+<script src="calendar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+body {
+  background-color: #f4f9fc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  border-radius: 15px;
+  height: 100%;
+}
+
+#taskList li.completed .task-text {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* 🌄 Hero Section */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=80') no-repeat center center;
+  background-size: cover;
+}
+
+.hero .container {
+  max-width: 700px;
+}
+
+/* 📱 Mobile Responsiveness */
+@media (max-width: 768px) {
+  .hero {
+    height: 60vh;
+    padding-top: 40px;
+    background-position: top center;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .display-4 {
+    font-size: 2rem !important;
+  }
+
+  #timeDisplay {
+    font-size: 2.5rem !important;
+  }
+
+  .btn-group,
+  .d-flex.flex-wrap {
+    flex-direction: column !important;
+  }
+
+  .btn-group .btn,
+  .d-flex.flex-wrap .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .calendar-table td {
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .display-4 {
+    font-size: 2rem !important;
+  }
+
+  .btn, input {
+    font-size: 0.9rem;
+  }
+
+  #timeDisplay {
+    font-size: 2.5rem !important;
+  }
+
+  .calendar-table {
+    font-size: 0.75rem;
+  }
+}
